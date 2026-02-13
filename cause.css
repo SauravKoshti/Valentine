@@ -155,9 +155,16 @@ h1 {
 }
 
 @media (max-width: 768px) {
-    h1 { font-size: 2rem; }
-    .reason-card { margin: 1rem; }
-    .reason-text { font-size: 1rem; }
+    * { cursor: auto; }
+    .custom-cursor { display: none; }
+    body { padding: 1rem; }
+    h1 { font-size: 1.8rem; }
+    .reason-card { margin: 1rem 0; padding: 1.5rem; }
+    .reason-text { font-size: 0.95rem; }
+    .shuffle-button { font-size: 1rem; padding: 0.8rem 1.5rem; }
+    .ending-text { font-size: 1.5rem; }
+    .teddy-hug { width: 150px; }
+    .gif-overlay img { max-width: 90%; max-height: 90%; }
 }
 .shuffle-button {
     background: linear-gradient(45deg, #ff69b4, #ff99cc);

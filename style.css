@@ -81,7 +81,10 @@ h1 {
 }
 
 @media (max-width: 768px) {
+    * { cursor: auto; }
+    .cursor { display: none; }
     h1 { font-size: 2rem; }
-    .greeting { font-size: 1.2rem; }
-    .cta-button { font-size: 1rem; }
+    .greeting { font-size: 1rem; padding: 0 1rem; }
+    .cta-button { font-size: 1rem; padding: 0.8rem 1.5rem; }
+    .container { padding: 1rem; }
 }

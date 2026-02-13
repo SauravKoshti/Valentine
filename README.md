@@ -1,9 +1,9 @@
-# 🎂 Happy Birthday Mini Website 🎉  
+# 💝 Happy Valentine's Day Mini Website 💕  
 
-A beautiful, interactive mini website I built to celebrate my girlfriend’s special day ❤️.  
+A beautiful, interactive mini website I built to celebrate Valentine's Day with my girlfriend ❤️.  
 This project is made with **HTML, CSS, and JavaScript** and includes animations, surprises, and heartfelt wishes.  
 
-✨ Anyone can use this project to create a unique online birthday greeting for their loved one!  
+✨ Anyone can use this project to create a unique online Valentine's greeting for their loved one!  
 
 ---
 
@@ -14,7 +14,7 @@ This project is made with **HTML, CSS, and JavaScript** and includes animations,
 
 
 ## 🎁 Features   
-- 💌 Heartfelt birthday message with typewriter effect  
+- 💌 Heartfelt Valentine's message with typewriter effect  
 - 🌟 Responsive design (works on phone & desktop)  
 - ✨ Easy to customize for anyone  
 
@@ -31,3 +31,24 @@ This project is made with **HTML, CSS, and JavaScript** and includes animations,
 1. Clone the repo:  
    ```bash
    git clone https://github.com/nikitayadav19/HappyBirthdayGF.git
+   ```
+
+2. Open `index.html` in your browser
+
+3. Customize the content:
+   - Edit text in HTML files
+   - Replace images with your own
+   - Modify colors and styles in CSS files
+
+---
+
+## 💖 Perfect For  
+- Valentine's Day surprises
+- Anniversary celebrations
+- Romantic gestures
+- Expressing your love creatively
+
+---
+
+## 📝 License  
+Feel free to use this project for personal purposes. Spread the love! ❤️
